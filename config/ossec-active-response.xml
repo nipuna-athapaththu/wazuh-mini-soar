@@ -1,0 +1,13 @@
+<ossec_config>
+  <command>
+    <name>mini-soar-block</name>
+    <executable>custom-soar.py</executable>
+    <timeout_allowed>no</timeout_allowed>
+  </command>
+
+  <active-response>
+    <command>mini-soar-block</command>
+    <location>server</location>
+    <rules_id>100100</rules_id>
+  </active-response>
+</ossec_config>
