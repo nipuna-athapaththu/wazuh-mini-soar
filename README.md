@@ -207,11 +207,8 @@ Building an automated cross-OS defense pipeline required diagnosing and resolvin
 
 ## 📸 Screenshots & Demo
 
-> *Upload your screenshots to the `screenshots/` directory and embed your demo video here:*
+<img width="1376" height="768" alt="Gemini_Generated_Image_1v4y9d1v4y9d1v4y" src="https://github.com/user-attachments/assets/7e0dfbee-498e-44fa-bac5-8d60e3dba399" />
 
-- **Real-Time Discord SOAR Alert & Analyst Unblock Audit:** `screenshots/discord-alert.png`
-- **Windows Defender Firewall Inbound Block Rule:** `screenshots/windows-firewall.png`
-- **Structured Incident Audit CSV (`soar-incidents.csv`):** `screenshots/incident-log.png`
 
 ---
 
