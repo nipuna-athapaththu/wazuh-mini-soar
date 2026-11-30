@@ -209,6 +209,8 @@ Building an automated cross-OS defense pipeline required diagnosing and resolvin
 
 <img width="1376" height="768" alt="Gemini_Generated_Image_1v4y9d1v4y9d1v4y" src="https://github.com/user-attachments/assets/7e0dfbee-498e-44fa-bac5-8d60e3dba399" />
 
+<img width="1672" height="941" alt="SOC   SOAR Implementation Lifecycle" src="https://github.com/user-attachments/assets/a20574ae-2652-4435-9f19-da574ab8c6f1" />
+
 
 ---
 
