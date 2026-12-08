@@ -84,10 +84,18 @@ wazuh-mini-soar/
 ├── config/
 │   ├── local_rules.xml           # Custom Wazuh correlation rule (100100)
 │   └── ossec-active-response.xml # Wazuh Manager active-response configuration
-└── screenshots/
-    ├── discord-alert.png         # Discord SOAR block & analyst unblock alerts
-    ├── windows-firewall.png      # Windows Defender Firewall rule verification
-    └── incident-log.png          # Structured CSV incident audit ledger
+└└── screenshots/
+    ├── MAIN.png                                 # 4-panel end-to-end Mini-SOAR live overview
+    ├── 01-wazuh-agent-active.png                # Wazuh dashboard showing active Windows 10 agent
+    ├── 02-windows-baseline.png                  # Clean Windows 10 baseline (sshd, WazuhSvc, no block rules)
+    ├── 03-siem-soar-config.png                  # Custom Rule 100100, allowlist & SOAR script config
+    ├── 04-kali-bruteforce-attack.png            # Kali Linux SMB brute-force simulation & containment timeout
+    ├── 05-wazuh-dashboard-alert.png             # Wazuh Threat Hunting alert (Rule 100100, Level 10, T1110)
+    ├── 05-wazuh-dashboard-with-bruteforce.png   # Side-by-side live attack & real-time SIEM detection
+    ├── 06-windows-firewall-blocked.png          # Automated Windows Defender Firewall inbound block rule
+    ├── 07-discord-auto-block.png                # Real-time Discord SOC notification (Auto-Block)
+    ├── 08-discord-block-unblock.png             # Full Discord lifecycle: Auto-Block & Analyst Manual Unblock
+    └── 09-csv-incident-ledger.png               # Structured CSV incident audit ledger & execution log
 ```
 
 ---
