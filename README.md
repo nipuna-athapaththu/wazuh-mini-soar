@@ -215,11 +215,27 @@ Building an automated cross-OS defense pipeline required diagnosing and resolvin
 
 ## 📸 Screenshots & Demo
 
+<img width="1916" height="1032" alt="MAIN" src="https://github.com/user-attachments/assets/f34f31e1-6a30-46f4-a693-7289ce6c417c" />
+
+
 <img width="1672" height="941" alt="Mini-SOAR Lab Architecture Diagram" src="https://github.com/user-attachments/assets/63ccadd2-d257-471d-bda2-8c565088f84b" />
 
 
 <img width="1672" height="941" alt="SOC   SOAR Implementation Lifecycle" src="https://github.com/user-attachments/assets/a20574ae-2652-4435-9f19-da574ab8c6f1" />
 
+### 📂 Additional Proof Screenshots
+All step-by-step live execution captures are available in the [`screenshots/`](./screenshots/) directory:
+
+- [Wazuh Active Agent Status](./screenshots/01-wazuh-agent-active.png)
+- [Clean Windows 10 Baseline](./screenshots/02-windows-baseline.png)
+- [SIEM Rule 100100 & SOAR Config](./screenshots/03-siem-soar-config.png)
+- [Kali SMB Brute-Force Attack](./screenshots/04-kali-bruteforce-attack.png)
+- [Wazuh Dashboard Alert (Rule 100100 / T1110)](./screenshots/05-wazuh-dashboard-alert.png)
+- [Side-by-Side Live Attack & SIEM Detection](./screenshots/05-wazuh-dashboard-with-bruteforce.png)
+- [Windows Defender Firewall Auto-Block Rule](./screenshots/06-windows-firewall-blocked.png)
+- [Discord Auto-Block Alert](./screenshots/07-discord-auto-block.png)
+- [Discord Auto-Block & Analyst Manual Unblock](./screenshots/08-discord-block-unblock.png)
+- [Structured CSV Incident Audit Ledger](./screenshots/09-csv-incident-ledger.png)
 
 ---
 
