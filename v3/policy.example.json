@@ -1,0 +1,10 @@
+{
+  "allowed_agents": ["001", "002"],
+  "lab_networks": ["192.168.56.0/24"],
+  "protected_networks": ["192.168.56.1/32", "192.168.56.2/32", "192.168.56.102/32", "10.0.2.15/32"],
+  "threshold": 5,
+  "window_seconds": 60,
+  "response_max_age": 600,
+  "indicators": {"192.168.56.50": "Synthetic lab indicator; investigate before approval"},
+  "live": {"agent": "", "hostname": "", "interface": ""}
+}

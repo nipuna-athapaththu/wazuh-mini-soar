@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Mini-SOAR | SOC console</title><link rel="stylesheet" href="/style.css"><script src="/app.js" defer></script></head>
+<body>
+<header><div class="brand"><span class="mark">MS</span><div><h1>Mini-SOAR</h1><p>Security operations console</p></div></div><span class="status">SIMULATION MODE</span></header>
+<main>
+<section class="access"><div><h2>Analyst workspace</h2><p>Paste the session token printed in your terminal to load the local incident database.</p></div><div class="auth"><label for="token">Session token</label><input id="token" type="password" autocomplete="off"><button id="connect">Connect</button></div></section>
+<p id="message" role="status">Waiting for session token.</p>
+<section class="metrics" aria-label="Incident metrics">
+<div><p>Events ingested</p><strong id="events">-</strong></div>
+<div><p>Incidents</p><strong id="incidents">-</strong></div>
+<div><p>Pending approval</p><strong id="pending">-</strong></div>
+<div><p>Contained (sim.)</p><strong id="contained">-</strong></div>
+<div><p>Policy denied</p><strong id="policy_denied">-</strong></div></section>
+<section class="panel"><div class="panel-head"><div><h2>Incident queue</h2><p>Review T1110 alerts, approve simulated containment and roll back responses.</p></div><button id="refresh" class="secondary">Refresh</button></div><div id="queue" class="queue"><p class="empty">Connect to view incidents.</p></div></section>
+<section class="panel"><div class="panel-head"><div><h2>Activity timeline</h2><p>Latest durable audit entries</p></div></div><div id="timeline"><p class="empty">No activity loaded.</p></div></section>
+</main><footer>Local lab edition · No network enforcement from this dashboard · Wazuh / MITRE ATT&amp;CK T1110</footer>
+</body></html>
