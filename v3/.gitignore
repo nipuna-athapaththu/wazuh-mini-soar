@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+*.sqlite*
+.env
+*.local.json
+*.pem
+*.key
+id_ed25519*

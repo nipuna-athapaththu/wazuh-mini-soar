@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> **Mini-SOAR v3 upgrade** — See [v3/README.md](v3/README.md) and [UPGRADE-V3.md](UPGRADE-V3.md) for the analyst-controlled implementation, reproducible simulation and testing instructions. The original lab documentation below is historical. Its original stdin test can modify a live firewall. Follow the v3 migration runbook before any live response.
+
 # 🛡️ Mini-SOAR Lab: Automated Threat Detection, Enrichment & Endpoint Containment
 
 ![Wazuh](https://img.shields.io/badge/SIEM-Wazuh-005571?style=for-the-badge&logo=wazuh&logoColor=white)
